@@ -1,0 +1,28 @@
+{
+    "name": "Diario de Caza y Pesca Pro",
+    "short_name": "Diario Pro",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#050505",
+    "theme_color": "#050505",
+    "description": "Tu registro premium de jornadas de caza y pesca.",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "https://ui-avatars.com/api/?name=D&background=f27f0d&color=fff&size=192",
+            "type": "image/png",
+            "sizes": "192x192",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "https://ui-avatars.com/api/?name=D&background=f27f0d&color=fff&size=512",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "sports",
+        "lifestyle"
+    ]
+}
